@@ -107,6 +107,30 @@ footer{text-align:center;padding:20px;color:#667}
 <a href="weighted-gpa.html" style="background:#fff;border:1px solid #dcebe0;border-radius:10px;padding:12px 10px;text-align:center;text-decoration:none;color:#166534;font-weight:bold;display:block">Weighted Average Calculator by Credit Hours</a>
 </nav>
 <!-- toolnav:end -->
+<!-- content:start -->
+<section style="max-width:680px;margin:25px auto;padding:0 15px;line-height:1.9">
+<h2 style="color:#166534">How age in years, months and days is calculated</h2>
+<p>Age is the difference between today and the date of birth, counted in whole years, then whole months, then leftover days. When today's day number is smaller than the birth day you borrow a month; when the month is smaller you borrow a year.</p>
+
+<h3 style="color:#166534">Worked example</h3>
+<p>Born 5 April 2005, today 23 December 2026:</p>
+<table style="width:100%;border-collapse:collapse;background:#fff;border:1px solid #dcebe0">
+<tr style="background:#dcebe0"><th style="padding:8px">Unit</th><th style="padding:8px">Calculation</th><th style="padding:8px">Result</th></tr>
+<tr><td style="padding:8px">Years</td><td style="padding:8px">2026 - 2005</td><td style="padding:8px">21</td></tr>
+<tr><td style="padding:8px">Months</td><td style="padding:8px">12 - 4</td><td style="padding:8px">8</td></tr>
+<tr><td style="padding:8px">Days</td><td style="padding:8px">23 - 5</td><td style="padding:8px">18</td></tr>
+</table>
+<p>The age is <strong>21 years, 8 months and 18 days</strong>.</p>
+<p>When the days come out negative, for example born 28 February and today 3 March, borrow from the previous month: 3 + 28 = 31 days, and one month comes off the month count.</p>
+
+<h3 style="color:#166534">Frequently asked</h3>
+<p><strong>Why do two age calculators disagree by a day?</strong> One counts actual days per month, the other treats every month as 30 days. The actual-day method is the accurate one and is what this page uses.</p>
+<p><strong>Can I get my age on another date?</strong> Yes, set the "calculate up to" date instead of today.</p>
+<p><strong>Does the leap year matter?</strong> Only for 29 February birthdays, and the calculation already accounts for it.</p>
+<p><strong>Why is my age in another calendar different?</strong> A lunar year is about 11 days shorter, so a Hijri age runs roughly 3% higher.</p>
+<p><strong>Can I get just the number of days between two dates?</strong> Use the date difference calculator for that.</p>
+</section>
+<!-- content:end -->
 <footer>Ehsebha © 2026<div id="vc" style="font-size:12px;color:#667;margin-top:6px"></div></footer>
 <script>
 function showResult(id, txt, shareMsg) {
